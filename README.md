@@ -1,8 +1,11 @@
 # Yogesh Kumar — Interactive Engineering Portfolio
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-C6FF00.svg?style=for-the-badge)](LICENSE)
+[![Live Portfolio](https://img.shields.io/badge/Live-yogeshkumar--systems.netlify.app-C6FF00?style=for-the-badge&logo=netlify)](https://yogeshkumar-systems.netlify.app)
 [![Next.js 14](https://img.shields.io/badge/Next.js-14.2-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5-5865FF?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+
+**Live Site:** [https://yogeshkumar-systems.netlify.app](https://yogeshkumar-systems.netlify.app)
 
 A futuristic, strict dark-mode, creative-brutalist developer portfolio crafted with **Next.js 14 (App Router)**, **TypeScript**, and **Tailwind CSS** — built as a curated engineering exhibition rather than a template card grid.
 

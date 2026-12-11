@@ -10,7 +10,7 @@ export const site: SiteConfig = {
   location: "India",
   timezone: "Asia/Kolkata",
   email: "yogeshkhatri697@gmail.com",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yogeshkumar.dev",
+  url: process.env.NEXT_PUBLIC_SITE_URL || process.env.URL || "https://yogeshkumar.dev",
   availability: {
     status: "open",
     label: "OPEN // SWE INTERNSHIPS, AI SYSTEMS & PRODUCT COLLABORATIONS",
