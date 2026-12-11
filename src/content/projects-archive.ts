@@ -16,6 +16,9 @@ export const archiveProjects: Project[] = [
       "47 modularized Gradle subprojects (:app, :core:*, :engine:*, :feature:*, :plugins:*) built for offline Gradle builds.",
       "Includes watchdog thermal/battery telemetry, AES-256 keystore protection, and plugin SHA-256 verification.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/Yorix", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 295,
@@ -92,6 +95,9 @@ export const archiveProjects: Project[] = [
       "Dedicated npm workspace packages: @sargam/shared-types, @sargam/audio-core, @sargam/project-core, @sargam/waveform, @sargam/timeline.",
       "Keeps AudioContext node allocation outside React component render cycles for glitch-free playback.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/SARGAM", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 275,
@@ -111,6 +117,9 @@ export const archiveProjects: Project[] = [
       "Performs zero network requests — songs, lyric sections, chord notes, and ideas stay strictly on-device.",
       "Centralized token architecture with switchable themes and custom bottom navigation.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/SELA-Studio", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 270,
@@ -129,6 +138,9 @@ export const archiveProjects: Project[] = [
     highlights: [
       "Fuses live device sensor orientation with local celestial coordinate calculations.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/Vyom-AR-Sky-Explorer", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 265,
@@ -146,6 +158,9 @@ export const archiveProjects: Project[] = [
     stack: ["Kotlin", "Jetpack Compose", "Room", "Python", "FastAPI", "SQLAlchemy", "PyTorch", "Whisper"],
     highlights: [
       "End-to-end speech-to-intent-to-speech pipeline alongside native Android 3D SceneView rendering.",
+    ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/Max-AI-Companion", icon: "github" },
     ],
     status: "prototype",
     period: "2025",
@@ -184,6 +199,9 @@ export const archiveProjects: Project[] = [
       "Resolves MV3 isolated-world restrictions via a MAIN-world postMessage bridge to CodeMirror instances.",
       "Includes offline Java syntax repair, complexity notes, progress tracking, and strict MCQ exclusion.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/testpad-assistant", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 250,
@@ -202,6 +220,9 @@ export const archiveProjects: Project[] = [
     highlights: [
       "Tracks problem streaks, topic mastery heatmaps, and revision schedules offline in IndexedDB.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/PlacementPilot-AI", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 245,
@@ -219,6 +240,9 @@ export const archiveProjects: Project[] = [
     stack: ["React", "Vite", "JavaScript", "Express", "Node.js", "Gemini API"],
     highlights: [
       "Renders markdown review diagnostics, refactor tips, and syntax-highlighted diffs side by side.",
+    ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/Code-Review-AI", icon: "github" },
     ],
     status: "completed",
     period: "2026",
@@ -277,6 +301,9 @@ export const archiveProjects: Project[] = [
     highlights: [
       "Strict zero-DOM canvas UI with integer-scaled 480x270 virtual pixels, coyote time, and jump buffering.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/hogwarts-lost-spells", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 225,
@@ -294,6 +321,9 @@ export const archiveProjects: Project[] = [
     stack: ["Godot", "GDScript"],
     highlights: [
       "Custom 3D scene hierarchy, input mappings, and Forward Plus lighting setup.",
+    ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/RiftRun-Godot", icon: "github" },
     ],
     status: "completed",
     period: "2026",
@@ -313,6 +343,9 @@ export const archiveProjects: Project[] = [
     highlights: [
       "Includes Python level synthesis scripts and browser verification harness.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/Skyline-Parkour-3D", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 215,
@@ -330,6 +363,9 @@ export const archiveProjects: Project[] = [
     stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "Web Audio API"],
     highlights: [
       "Zero external sprite sheets — 20 Indian sweets and street foods drawn in procedural vector geometry.",
+    ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/MunchMelt", icon: "github" },
     ],
     status: "completed",
     period: "2026",
@@ -349,6 +385,9 @@ export const archiveProjects: Project[] = [
     highlights: [
       "Dynamic /dentists/[slug] and /blog/[slug] static routes paired with sitemap.ts and robots.ts.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/lumina-dental-concept", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 205,
@@ -366,6 +405,9 @@ export const archiveProjects: Project[] = [
     stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "GSAP", "Framer Motion"],
     highlights: [
       "Synchronized ScrollTrigger reveals and hardware-accelerated camera layer transitions.",
+    ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/luxury-watch-showcase-", icon: "github" },
     ],
     status: "completed",
     period: "2026",
@@ -426,6 +468,9 @@ export const archiveProjects: Project[] = [
     stack: ["React", "Vite", "JavaScript", "Firebase"],
     highlights: [
       "Generates live scannable booking confirmations via react-qr-code and route-guarded booking flows.",
+    ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/Safar-2.0", icon: "github" },
     ],
     status: "completed",
     period: "2025",
@@ -556,6 +601,9 @@ export const archiveProjects: Project[] = [
     highlights: [
       "Real-time live preview and printable certificate output with zero backend latency.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/Certificate-Generator-", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 150,
@@ -633,6 +681,7 @@ export const archiveProjects: Project[] = [
     ],
     links: [
       { label: "Open 3D Lab", href: "/lab", icon: "compass" },
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/Portfolio", icon: "github" },
     ],
     status: "live",
     period: "2026",

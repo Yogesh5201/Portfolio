@@ -36,6 +36,9 @@ export const featuredProjects: Project[] = [
       "Defense-in-depth security: AES-256-GCM authenticated secret storage, loopback/RFC-1918/metadata SSRF firewall, and sandboxed local file I/O.",
       "Separates Live Workflow Execution from Test Run simulation badges; verified 13/13 passing tests in tests/runner.test.js.",
     ],
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/AetherFlow", icon: "github" },
+    ],
     status: "completed",
     period: "2026",
     weight: 360,

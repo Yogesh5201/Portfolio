@@ -732,7 +732,7 @@ function AuraExhibition({ project, onOpen }: { project: Project; onOpen: () => v
           </div>
 
           <div className="border-t border-border pt-3 font-mono text-[11px] text-subtle">
-            Local Android workspace: verified in VERIFICATION_CHECKLIST.md & MODELS.md (prototype hardware SDK).
+            Open-source Android repository: verified in VERIFICATION_CHECKLIST.md &amp; MODELS.md.
           </div>
         </div>
       </div>

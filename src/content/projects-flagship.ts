@@ -157,6 +157,9 @@ export const flagshipProjects: Project[] = [
       verification:
         "Verified Hilt DI graph, Room persistence, offline ML Kit detection/labeling, MobileFaceNet 192D inference, depth heuristics, and SettingsStore in VERIFICATION_CHECKLIST.md.",
     },
+    links: [
+      { label: "GitHub Repository", href: "https://github.com/Yogesh5201/AURA-Vision-Assistant", icon: "github" },
+    ],
     status: "prototype",
     period: "2026",
     weight: 390,
